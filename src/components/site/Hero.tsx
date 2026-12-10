@@ -70,7 +70,7 @@ export function Hero() {
               </button>
             </Magnetic>
             <Magnetic>
-              <button onClick={() => go("contact")} className="rounded-xl border border-line bg-white/[0.03] px-5 py-3 text-sm font-medium transition hover:bg-white/[0.07]">Get in touch</button>
+              <button onClick={() => go("contact")} className="rounded-xl border border-line bg-ink/[0.03] px-5 py-3 text-sm font-medium transition hover:bg-ink/[0.07]">Get in touch</button>
             </Magnetic>
           </motion.div>
         </Tile>
@@ -87,7 +87,7 @@ export function Hero() {
           </div>
           <div className="mt-6">
             <div className="mb-1.5 flex justify-between text-[11px] text-subtle"><span>Task 3 · GeoGuardian</span><span>in progress</span></div>
-            <div className="h-1.5 overflow-hidden rounded-full bg-white/[0.06]">
+            <div className="h-1.5 overflow-hidden rounded-full bg-ink/[0.06]">
               <motion.div className="h-full rounded-full bg-gradient-to-r from-accent to-info" initial={{ width: 0 }} animate={{ width: "72%" }} transition={{ delay: 1, duration: 1.6, ease }} />
             </div>
           </div>
@@ -122,9 +122,9 @@ export function Hero() {
             <div className="relative min-h-44 overflow-hidden border-t border-line sm:border-l sm:border-t-0">
               <div className="absolute inset-0 bg-[linear-gradient(115deg,#29502c_0%,#3f7a3a_30%,#8b8f91_31%,#a7a9ab_52%,#356b34_53%,#5c8a3f_100%)]" />
               <div className="absolute inset-0 bg-[repeating-linear-gradient(90deg,transparent_0_22px,rgba(0,0,0,0.14)_22px_23px),repeating-linear-gradient(0deg,transparent_0_16px,rgba(0,0,0,0.14)_16px_17px)]" />
-              <div className="absolute inset-0 bg-gradient-to-r from-[#09090c] via-transparent to-transparent opacity-80" />
+              <div className="absolute inset-0 bg-gradient-to-r from-surface via-transparent to-transparent opacity-80" />
               <div className="sweep absolute inset-y-0 w-px bg-white shadow-[0_0_12px_white]" />
-              <span className="mono absolute right-3 top-3 rounded bg-black/60 px-1.5 py-0.5 text-[10px]">2019 → 2025</span>
+              <span className="mono absolute right-3 top-3 rounded bg-black/60 px-1.5 py-0.5 text-[10px] text-white">2019 → 2025</span>
             </div>
           </div>
         </Tile>
@@ -136,7 +136,7 @@ export function Hero() {
             <div key={r} className="marquee mt-4 overflow-hidden">
               <div className={`marquee-track flex w-max gap-2 ${r ? "rev" : ""}`}>
                 {[...row, ...row].map((s, i) => (
-                  <span key={i} className="rounded-lg border border-line bg-white/[0.03] px-3 py-1.5 text-[13px] text-fg/85">{s}</span>
+                  <span key={i} className="rounded-lg border border-line bg-ink/[0.03] px-3 py-1.5 text-[13px] text-fg/85">{s}</span>
                 ))}
               </div>
             </div>

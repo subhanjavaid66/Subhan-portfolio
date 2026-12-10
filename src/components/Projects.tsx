@@ -126,7 +126,7 @@ function Tests() {
   );
 }
 
-const METHOD: Record<string, string> = { GET: "text-info", POST: "text-accent", PUT: "text-[#f5c96b]", DELETE: "text-warn" };
+const METHOD: Record<string, string> = { GET: "text-info", POST: "text-accent", PUT: "text-[#f5c96b] light:text-amber-600", DELETE: "text-warn" };
 function Api() {
   const eps = [
     ["POST", "/api/auth/login"],

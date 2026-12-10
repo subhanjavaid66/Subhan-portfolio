@@ -22,7 +22,7 @@ function Head({ k, title, sub }: { k: string; title: string; sub?: string }) {
   );
 }
 
-const Tag = ({ t }: { t: string }) => <span className="rounded-md border border-line bg-white/[0.03] px-2 py-1 text-[11px] text-muted">{t}</span>;
+const Tag = ({ t }: { t: string }) => <span className="rounded-md border border-line bg-ink/[0.03] px-2 py-1 text-[11px] text-muted">{t}</span>;
 
 /* ─────────────── About ─────────────── */
 export function About() {
@@ -52,7 +52,7 @@ export function About() {
                 <div className="mt-3 text-lg font-semibold">{e.title}</div>
                 <div className="text-sm text-muted">{e.org}</div>
               </div>
-              <span className="mono shrink-0 rounded-md bg-white/[0.04] px-2 py-1 text-[11px] text-subtle">{e.period}</span>
+              <span className="mono shrink-0 rounded-md bg-ink/[0.04] px-2 py-1 text-[11px] text-subtle">{e.period}</span>
             </div>
             <div className="mt-4 text-xs text-subtle">{e.note}</div>
           </Tile>
@@ -81,7 +81,7 @@ export function Work() {
             <p className="mt-5 text-sm leading-relaxed text-fg/75">{featured.description}</p>
             <div className="mt-5 grid gap-2">
               {featured.formulas.map((f) => (
-                <div key={f.name} className="flex items-center justify-between rounded-xl border border-line bg-white/[0.02] px-3.5 py-2.5">
+                <div key={f.name} className="flex items-center justify-between rounded-xl border border-line bg-ink/[0.02] px-3.5 py-2.5">
                   <span className="mono text-xs text-info">{f.name}</span>
                   <span className="text-sm text-fg/85">{f.expr}</span>
                 </div>
@@ -93,7 +93,7 @@ export function Work() {
         </div>
         <div className="mt-8 grid grid-cols-2 gap-px overflow-hidden rounded-2xl border border-line bg-line md:grid-cols-4">
           {featured.pipeline.map((p, i) => (
-            <motion.div key={p.k} initial={{ opacity: 0 }} whileInView={{ opacity: 1 }} viewport={{ once: true }} transition={{ delay: (i % 4) * 0.07 }} className="bg-[#0a0a0f] p-4 transition-colors hover:bg-[#101018]">
+            <motion.div key={p.k} initial={{ opacity: 0 }} whileInView={{ opacity: 1 }} viewport={{ once: true }} transition={{ delay: (i % 4) * 0.07 }} className="bg-surface p-4 transition-colors hover:bg-sunken">
               <div className="mono text-[10px] text-accent">{p.k}</div>
               <div className="mt-2 text-sm font-medium">{p.t}</div>
               <div className="mt-1 text-xs leading-snug text-subtle">{p.d}</div>
@@ -127,7 +127,7 @@ export function Work() {
           <span className="eyebrow">More on GitHub</span>
           <div>
             <div className="text-4xl font-bold leading-[1] tracking-[-0.04em]">See the<br /><span className="g-text">source code</span></div>
-            <a href={profile.github} target="_blank" rel="noreferrer" className="mt-6 inline-flex items-center gap-2 rounded-xl border border-line px-4 py-2.5 text-sm transition hover:bg-white/[0.05]">
+            <a href={profile.github} target="_blank" rel="noreferrer" className="mt-6 inline-flex items-center gap-2 rounded-xl border border-line px-4 py-2.5 text-sm transition hover:bg-ink/[0.05]">
               github.com <span className="transition-transform group-hover:translate-x-1">↗</span>
             </a>
           </div>
@@ -189,7 +189,7 @@ export function Stack() {
             <div className="mt-5 flex flex-wrap gap-2">
               {s.items.map((it, j) => (
                 <motion.span key={it} initial={{ opacity: 0, y: 8 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.1 + j * 0.03, ease }}
-                  className="rounded-lg border border-line bg-white/[0.03] px-3 py-1.5 text-sm text-fg/85 transition-colors hover:border-accent/50 hover:text-accent">
+                  className="rounded-lg border border-line bg-ink/[0.03] px-3 py-1.5 text-sm text-fg/85 transition-colors hover:border-accent/50 hover:text-accent">
                   {it}
                 </motion.span>
               ))}
@@ -219,7 +219,7 @@ export function Contact() {
             <Magnetic>
               <a href={`mailto:${profile.email}`} className="flex items-center gap-2 rounded-xl bg-fg px-6 py-3.5 font-semibold text-canvas shadow-[0_10px_50px_-10px_rgba(167,139,250,0.7)]">{profile.email} →</a>
             </Magnetic>
-            <button onClick={copy} className="rounded-xl border border-line bg-white/[0.03] px-5 py-3.5 text-sm transition hover:bg-white/[0.07]">{copied ? "Copied ✓" : "Copy email"}</button>
+            <button onClick={copy} className="rounded-xl border border-line bg-ink/[0.03] px-5 py-3.5 text-sm transition hover:bg-ink/[0.07]">{copied ? "Copied ✓" : "Copy email"}</button>
           </div>
           <div className="mt-10 flex flex-wrap justify-center gap-6 text-sm text-muted">
             <a href={profile.linkedin} target="_blank" rel="noreferrer" className="link-u hover:text-fg">LinkedIn ↗</a>
